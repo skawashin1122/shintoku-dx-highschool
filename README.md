@@ -16,7 +16,7 @@ site/                    ← GitHub リポジトリ shintoku-dx-highschool
       ├─ emblem.png       校章
       ├─ chara-shintokun.webp  キャラクター（兄）※元画像の白背景を透過・余白カット
       ├─ chara-kiki.webp       キャラクター（妹）※余白カット
-      └─ ogp.png          ★共有用画像 1200×630（未作成）
+      └─ ogp.png          共有用画像（OGP）1200×630。元データは ogp-src/ogp.html
 ```
 以下の表のパスは、すべて `public/` の中のものです。
 
@@ -46,3 +46,11 @@ URLの末尾に `?now=日時` を付けると、その時刻として表示さ�
 GitHub の `main` ブランチにプッシュすると、Cloudflare Pages が自動で公開し直します（ビルド不要）。
 Cloudflare Pages の設定は「ビルドコマンド：空欄」「ビルド出力ディレクトリ：`public`」です。
 `public/index.html` をダブルクリックしても表示できます（Googleフォントのみネット接続が必要）。
+
+## 共有用画像（OGP）を作り直すとき
+1. `ogp-src/ogp.html` の文字などを直す（公開はされないファイル）。
+2. PowerShell で `site` フォルダに移動し、次を実行する（Chrome で 1200×630 の画像を書き出す）。
+   ```
+   & "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --hide-scrollbars --force-device-scale-factor=1 --window-size=1200,630 --allow-file-access-from-files --virtual-time-budget=3000 --screenshot="$PWD\public\img\ogp.png" "file:///$($PWD -replace '\\','/')/ogp-src/ogp.html"
+   ```
+3. `public/index.html` の `og:image` と `twitter:image` の `?v=` を新しくする（LINE などが古い画像を使い続けるのを防ぐ）。

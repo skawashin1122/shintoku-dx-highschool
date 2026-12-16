@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<!--
+  OGP画像（public/img/ogp.png）の元データ。公開はされない。
+  作り直すとき：Chrome / Edge のヘッドレス機能で 1200×630 のスクリーンショットを撮る
+  （手順は site/README.md）。
+-->
+<style>
+  @font-face { font-family: "NotoJP"; src: local("Noto Sans JP"), local("NotoSansJP-VF"); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    font-family: "Noto Sans JP", "NotoJP", "BIZ UDPGothic", sans-serif; color: #fff;
+    background: radial-gradient(ellipse at 78% 18%, #14386a 0%, #0B1120 62%);
+    position: relative;
+  }
+  .grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(56,189,248,.10) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(56,189,248,.10) 1px, transparent 1px);
+    background-size: 40px 40px;
+    -webkit-mask-image: radial-gradient(ellipse at center, #000 35%, transparent 85%);
+  }
+  .wrap { position: absolute; inset: 0; padding: 48px 60px; }
+  .school { display: flex; align-items: center; gap: 14px; }
+  .school img { width: 60px; height: 60px; }
+  .school b { display: block; font-size: 24px; line-height: 1.3; }
+  .school span { font-size: 18px; color: #94A3B8; }
+  .badges { display: flex; gap: 10px; margin-top: 22px; }
+  .badges span { font-size: 17px; font-weight: 700; padding: 5px 16px; border-radius: 999px; }
+  .b1 { border: 1.5px solid rgba(56,189,248,.6); color: #7DD3FC; background: rgba(56,189,248,.1); }
+  .b2 { border: 1.5px solid rgba(167,139,250,.6); color: #C4B5FD; background: rgba(167,139,250,.12); }
+  .year { margin-top: 22px; font-size: 28px; font-weight: 700; color: #CBD5E1; }
+  h1 {
+    font-size: 92px; font-weight: 900; line-height: 1.12; letter-spacing: .02em;
+    background: linear-gradient(90deg, #fff 35%, #38BDF8); -webkit-background-clip: text; color: transparent;
+  }
+  .copy { margin-top: 6px; font-size: 32px; font-weight: 700; }
+  .copy em { font-style: normal; color: #FBBF24; }
+  .info { margin-top: 22px; padding-left: 16px; border-left: 4px solid #38BDF8; font-size: 25px; font-weight: 700; line-height: 1.5; }
+  .info .mono { font-family: Consolas, "JetBrains Mono", monospace; letter-spacing: .02em; }
+  .charas { position: absolute; right: 44px; top: 70px; width: 380px; height: 250px; }
+  .charas img { position: absolute; filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff) drop-shadow(0 0 22px rgba(56,189,248,.5)); }
+  .bro { width: 270px; left: 0; top: 0; }
+  .sis { width: 190px; right: 0; bottom: -10px; }
+  .icons { position: absolute; right: 50px; bottom: 50px; display: grid; grid-template-columns: repeat(4, 84px); gap: 12px; }
+  .icons img { width: 84px; height: 84px; border-radius: 18px; background: #fff; box-shadow: 0 6px 16px rgba(0,0,0,.35); }
+  .url { position: absolute; left: 60px; bottom: 26px; font-family: Consolas, monospace; font-size: 17px; color: #64748B; }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="school">
+      <img src="../public/img/emblem.png" alt="">
+      <div><b>宮崎県立日南振徳高等学校</b><span>情報ソリューション科</span></div>
+    </div>
+    <div class="badges"><span class="b1">文部科学省 DXハイスクール校</span><span class="b2">文部科学省 生成AIパイロット校</span></div>
+    <p class="year">令和8年度 DXハイスクール事業</p>
+    <h1>研究成果発表会</h1>
+    <p class="copy">日南の<em>“まだ来ん”</em>を、コードで解く。</p>
+    <p class="info"><span class="mono">2027.01.21</span>（木）<span class="mono">13:00–15:00</span><br>小村寿太郎記念館 大会議室</p>
+  </div>
+  <div class="charas">
+    <img class="bro" src="../public/img/chara-shintokun.webp" alt="">
+    <img class="sis" src="../public/img/chara-kiki.webp" alt="">
+  </div>
+  <div class="icons">
+    <img src="../public/img/icons/01-losstime.webp" alt="">
+    <img src="../public/img/icons/02-tokimeguri.webp" alt="">
+    <img src="../public/img/icons/03-emotabi.webp" alt="">
+    <img src="../public/img/icons/04-ekimachi.webp" alt="">
+    <img src="../public/img/icons/05-kamitaiou.webp" alt="">
+    <img src="../public/img/icons/06-smartgansho.webp" alt="">
+    <img src="../public/img/icons/07-mamori.webp" alt="">
+    <img src="../public/img/icons/08-sukima.webp" alt="">
+  </div>
+  <p class="url">shintoku-dx-highschool.pages.dev</p>
+</body>
+</html>
