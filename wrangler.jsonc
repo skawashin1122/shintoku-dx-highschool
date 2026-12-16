@@ -1,9 +1,9 @@
-// Cloudflare Workers（静的アセット）の設定。このフォルダの中身をそのまま公開する。
+// Cloudflare の設定。public フォルダの中身だけを公開する（README などは公開されない）。
 {
   "name": "shintoku-dx-highschool",
   "compatibility_date": "2026-12-01",
   "assets": {
-    "directory": ".",
+    "directory": "./public",
     "not_found_handling": "404-page"
   }
 }
