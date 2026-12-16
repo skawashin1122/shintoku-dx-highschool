@@ -299,3 +299,6 @@ a { color: inherit; }
 .venue__photo { margin: 0; }
 .venue__photo img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--line); }
 .venue__photo figcaption { margin-top: 8px; font-size: 13px; color: var(--muted); }
+
+/* 詳細ポップアップ：閉じるボタン（×）と見出しが重ならないよう右側を空ける */
+.m-head__row { padding-right: 40px; }
