@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>令和8年度 DXハイスクール事業 研究成果発表会｜宮崎県立日南振徳高等学校</title>
+<meta name="description" content="宮崎県立日南振徳高等学校 情報ソリューション科の生徒が作成した8つのWebアプリ・AIシステムを発表します。令和9年1月21日（木）小村寿太郎記念館。">
+<meta property="og:title" content="令和8年度 DXハイスクール事業 研究成果発表会">
+<meta property="og:description" content="情報ソリューション科の生徒が作成した8つのWebアプリ・AIシステム">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/ogp.png">
+<meta name="theme-color" content="#0B1120">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=20261216j">
+</head>
+<body>
+
+<a class="skip" href="#projects">本文へスキップ</a>
+
+<!-- 固定ナビ -->
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top">
+    <img src="img/emblem.png" alt="" class="nav__emblem" data-fallback="emblem">
+    <span>DX研究成果発表会</span>
+  </a>
+  <nav class="nav__links" aria-label="ページ内リンク">
+    <a href="#projects">作品</a>
+    <a href="#timetable">タイムテーブル</a>
+    <a href="#venue">会場</a>
+    <a href="#survey">アンケート</a>
+  </nav>
+</header>
+
+<!-- ① ヒーロー -->
+<section class="hero" id="top">
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="hero__inner">
+    <div class="hero__top">
+      <div class="school">
+        <img src="img/emblem.png" alt="校章" class="school__emblem" data-fallback="emblem">
+        <div>
+          <p class="school__name">宮崎県立日南振徳高等学校</p>
+          <p class="school__dept">情報ソリューション科</p>
+        </div>
+      </div>
+      <ul class="badges">
+        <li>文部科学省 DXハイスクール校</li>
+        <li>文部科学省 生成AIパイロット校</li>
+      </ul>
+    </div>
+
+    <div class="hero__main">
+      <div class="hero__text">
+        <p class="terminal" aria-hidden="true"><span class="terminal__prompt">$</span> <span id="typing"></span><span class="terminal__cursor">▍</span></p>
+        <p class="hero__year">令和8年度 DXハイスクール事業</p>
+        <h1 class="hero__title">研究成果発表会</h1>
+        <p class="hero__copy">日南の<span class="hl">“まだ来ん”</span>を、<br class="sp">コードで解く。</p>
+        <div class="hero__info">
+          <p><span class="mono">2027.01.21</span> 木｜<span class="mono">13:00–15:00</span><small>（受付 12:45）</small></p>
+          <p>小村寿太郎記念館 大会議室</p>
+        </div>
+      </div>
+      <div class="hero__chara">
+        <div class="bubble" id="charaBubble">情報ソリューション科の生徒が<br>作成した8つのアプリ<br>ぜひ試してね！</div>
+        <div class="charas">
+          <img src="img/chara-shintokun.webp" alt="学校キャラクター（兄）" class="chara chara--bro" width="640" height="388">
+          <img src="img/chara-kiki.webp" alt="学校キャラクター（妹）" class="chara chara--sis" width="640" height="376">
+        </div>
+      </div>
+    </div>
+
+    <!-- 当日モード：ステータスバー -->
+    <div class="status" id="status" role="status" aria-live="polite">
+      <span class="status__dot"></span>
+      <span class="status__label" id="statusLabel">読み込み中…</span>
+      <span class="status__sub" id="statusSub"></span>
+    </div>
+
+    <div class="quick">
+      <a href="#projects">8つの発表作品</a>
+      <a href="#timetable">タイムテーブル</a>
+      <a href="#venue">会場・アクセス</a>
+      <a href="#survey">アンケート</a>
+    </div>
+  </div>
+</section>
+
+<main>
+  <!-- ② 事業紹介 -->
+  <section class="section about" id="about">
+    <div class="container">
+      <p class="eyebrow mono">// ABOUT</p>
+      <h2 class="section__title">DXハイスクールの1年</h2>
+      <p class="lead">本校情報ソリューション科では、文部科学省 DXハイスクール事業の指定を受け、大学・企業と連携しながらデジタル社会を支えるIT人材の育成に取り組んできました。AWS Academy加盟校として学んだクラウド技術や、AI・データ分析を活用し、<strong>生徒自身が地域や学校の課題を見つけ、解決するアプリを開発</strong>しました。</p>
+      <div class="members">
+        <div class="member member--aws">
+          <img src="img/aws-academy-logo.png" alt="AWS Academy" class="member__logo" width="300" height="76" loading="lazy">
+          <p class="member__text"><strong>AWS Academy 加盟校</strong><br>Amazon Web Services のクラウド教育プログラムを授業で導入しています。</p>
+        </div>
+        <div class="member member--github">
+          <img src="img/github-education-logo.png" alt="GitHub Education" class="member__logo" width="600" height="115" loading="lazy">
+          <p class="member__text"><strong>GitHub Education</strong><br>コーディングの学びを、テクノロジー業界でのキャリアにつなげる教育プログラムを授業で導入しています。</p>
+        </div>
+      </div>
+      <ul class="stats">
+        <li><span class="stats__num mono">8</span><span class="stats__label">チーム</span></li>
+        <li><span class="stats__num mono">34</span><span class="stats__label">名の生徒</span></li>
+        <li><span class="stats__num mono">AWS</span><span class="stats__label">クラウドで構築</span></li>
+        <li><span class="stats__num mono">AI</span><span class="stats__label">LLM・OCR・音声</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ③ 発表作品 -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <p class="eyebrow mono">// PROJECTS</p>
+      <h2 class="section__title">8つの発表作品</h2>
+      <p class="note">カードをタップすると詳細が開きます。</p>
+
+      <div class="filters" role="group" aria-label="作品の絞り込み">
+        <div class="filters__row" data-filter-group="half">
+          <button class="chip is-active" data-value="all">すべて <span class="mono">8</span></button>
+          <button class="chip" data-value="前半">前半 <span class="mono">13:10〜</span></button>
+          <button class="chip" data-value="後半">後半 <span class="mono">14:00〜</span></button>
+        </div>
+        <div class="filters__row" data-filter-group="theme" id="themeFilters">
+          <button class="chip is-active" data-value="all">全テーマ</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cards"></div>
+      <p class="note note--warn">※発表順は仮です（確定後に更新します）。</p>
+    </div>
+  </section>
+
+  <!-- ④ タイムテーブル -->
+  <section class="section timetable" id="timetable">
+    <div class="container">
+      <p class="eyebrow mono">// TIMETABLE</p>
+      <h2 class="section__title">当日のタイムテーブル</h2>
+      <p class="note">1チーム10分（発表5分＋質疑・講評4分＋入替1分）／時刻は目安です。</p>
+      <ol class="timeline" id="timeline"></ol>
+      <div class="moderator">
+        <span class="moderator__role mono">MODERATOR</span>
+        <span>井料 央智 様（株式会社ベネッセコーポレーション）</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑤ 会場 -->
+  <section class="section venue" id="venue">
+    <div class="container">
+      <p class="eyebrow mono">// VENUE</p>
+      <h2 class="section__title">会場・アクセス</h2>
+      <div class="venue__grid">
+        <div class="venue__info">
+          <h3>小村寿太郎記念館 大会議室</h3>
+          <p>宮崎県日南市飫肥4丁目2-20-1</p>
+          <div class="btns">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%9D%91%E5%AF%BF%E5%A4%AA%E9%83%8E%E8%A8%98%E5%BF%B5%E9%A4%A8" target="_blank" rel="noopener">Googleマップで開く</a>
+            <a class="btn btn--ghost" href="tel:0987251905">電話する 0987-25-1905</a>
+          </div>
+          <dl class="venue__dl">
+            <dt>受付</dt><dd>12:45〜（来賓・保護者）</dd>
+            <dt>駐車場</dt><dd>飫肥観光駐車場を利用（普通車無料）</dd>
+          </dl>
+        </div>
+        <figure class="venue__map venue__photo">
+          <img src="img/venue-entrance.webp" alt="小村寿太郎記念館（国際交流センター 小村記念館）の正面入口" width="1200" height="900" loading="lazy">
+          <figcaption>会場入口（国際交流センター 小村記念館）</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑥ アンケート -->
+  <section class="section survey" id="survey">
+    <div class="container survey__box">
+      <div class="survey__chara">
+        <div class="bubble bubble--sm">感想を聞かせてね！</div>
+        <img src="img/chara-kiki.webp" alt="" class="chara chara--sm" width="640" height="376" loading="lazy">
+      </div>
+      <div>
+        <h2 class="section__title">アンケートのお願い</h2>
+        <p>生徒の今後の学びのため、ご感想をお聞かせください（約2分）。</p>
+        <a class="btn btn--lg" id="surveyBtn" aria-disabled="true">14:40から回答できます</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑦ 連携機関 -->
+  <section class="section partners">
+    <div class="container">
+      <p class="eyebrow mono">// PARTNERS</p>
+      <h2 class="section__title">連携機関</h2>
+      <ul class="partners__list">
+        <li>宮崎産業経営大学</li>
+        <li>宮崎情報ビジネス専門学校</li>
+        <li>アディッシュプラス株式会社</li>
+        <li>株式会社エスプールリンク</li>
+        <li>サクシード株式会社</li>
+        <li>ポート株式会社</li>
+        <li>株式会社フェニックスシステム研究所</li>
+        <li>株式会社オルターブース</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<!-- ⑧ フッター -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__school">
+      <img src="img/emblem.png" alt="" class="school__emblem" data-fallback="emblem">
+      <div>
+        <p>宮崎県立日南振徳高等学校 情報ソリューション科</p>
+      </div>
+    </div>
+    <p class="footer__small mono">© 2027 Nichinan Shintoku High School</p>
+  </div>
+</footer>
+
+<!-- 作品詳細モーダル -->
+<dialog class="modal" id="modal" aria-labelledby="modalTitle">
+  <div class="modal__inner" id="modalBody"></div>
+</dialog>
+
+<script src="data/projects.js?v=20261216j"></script>
+<script src="js/main.js?v=20261216j"></script>
+</body>
+</html>
