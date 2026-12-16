@@ -1,0 +1,9 @@
+// Cloudflare Workers（静的アセット）の設定。このフォルダの中身をそのまま公開する。
+{
+  "name": "shintoku-dx-highschool",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}
