@@ -39,9 +39,10 @@ URLの末尾に `?now=日時` を付けると、その時刻として表示さ�
 - 閉会（アンケート有効）：`index.html?now=2027-01-21T14:45`
 
 ## 作品ごとのURL（QRコード用）
-`https://（公開URL）/#project-01` 〜 `#project-08`
+`https://shintoku-dx-highschool.pages.dev/#project-01` 〜 `#project-08`
 
 ## 公開
-GitHub の `main` ブランチにプッシュすると、Cloudflare が自動で公開し直します（ビルド不要）。
+公開URL：https://shintoku-dx-highschool.pages.dev （Cloudflare Pages）
+GitHub の `main` ブランチにプッシュすると、Cloudflare Pages が自動で公開し直します（ビルド不要）。
 Cloudflare Pages の設定は「ビルドコマンド：空欄」「ビルド出力ディレクトリ：`public`」です。
 `public/index.html` をダブルクリックしても表示できます（Googleフォントのみネット接続が必要）。
